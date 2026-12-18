@@ -7,7 +7,7 @@ This folder contains the scripts used for the analyses conducted as part of the 
 ### Genome assembly and quality control
 
 1. GenomeSizeEstimation_Smudgeplot_v1.1.sh: Bash script to estimate genome size and heterozygosity from k-mer coverage distributions (JellyFish v2.3, GenomeScope2) and to infer ploidy (Smudgeplot v0.2.4). Kmer size was set to 21.
-2. AssemblyHifiAsm_QualityAssessment_v3.2.sh: Bash script for the de novo assembly of the HiFi reads with HiFiasm v0.25 (-s 0.32), conversion of the GFA files to FASTA (primary assembly and haplotigs 1 and 2), and the first quality check (QUAST v5.0.2, Merqury v1.3, BUSCO v5.4.7, Blobtools v3.1.4).
+2. AssemblyHifiAsm_QualityAssessment_v3.2.sh: Bash script for the de novo assembly of the HiFi reads with HiFiasm v0.25 (-s 0.32), conversion of the GFA files to FASTA (primary assembly and haplotigs 1 and 2), and the first quality check (QUAST v5.0.2, Merqury v1.3, BUSCO v5.4.7, Blobtools v3.1.4). The settings used were a query with genes from mitochondrial genome of _Platynereis dumerlii_ (NC_000931), an e-value of 1e-20 and keeping only the best hit (1). 
 3. FilteredDatasets_QualityAssessment_v2.1.sh: Bash script for the removal of potential contaminants with Blobtools (filtering by coverage, GC content and contig length) and the quality check of the filtered assemblies.
 4. PurgeDups_QualityAssessment_v4.0.sh: Bash script for the purging of heterozygous duplications from the filtered assemblies with Purge_dups v1.0.1 and the quality check of the filtered and purged assemblies.
 
