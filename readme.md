@@ -1,4 +1,4 @@
-The folder "AegialitesGenome" contains the scripts used for the genome assembly without scaffolding for the thesis on the reference genome of three species of _Aegialites_ (Hexapoda).
+The folder "AegialitesGenome" contains the scripts used for the genome assembly without scaffolding for the thesis on the reference genome of two species of _Aegialites_ (Hexapoda).
 
 The folder "EmplectonemaGenome" contains the scripts used for the genome assembly without scaffolding for the paper on the reference genome of _Emplectonema gracile_ (Nemertea).
 
