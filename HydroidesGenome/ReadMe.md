@@ -25,7 +25,7 @@ This folder contains the scripts used for the analyses conducted as part of the 
 11. RepeatMasking_v1.2.sh: Three rounds of masking with RepeatMasker (simple repeats, Dfam Metazoa, custom library), including ProcessRepeats and the repeat landscape plots.
 
 ### Gene annotation
-12. Annotation_v1.1.sh: Bash script for protein-coding gene annotation on the soft-masked purged primary assembly: protein alignment with Miniprot, ab initio prediction with GALBA/AUGUSTUS, integration with EvidenceModeler, filtering of low-quality models (diamond v2.0.7, minimum ORF of 50 amino acids), functional annotation (InterProScan v5.62-94.0, diamond blastp against UniProt, merged with AGAT) and BUSCO completeness check in protein mode.
+12. Annotation_v1.1.sh: Bash script for protein-coding gene annotation on the soft-masked purged primary assembly: protein alignment with Miniprot, ab initio prediction with GALBA/AUGUSTUS, integration with EvidenceModeler, filtering of low-quality models (diamond v2.0.7, minimum ORF of 50 amino acids), functional annotation (InterProScan v5.62-94.0, diamond blastp against UniProt, merged with AGAT) and BUSCO completeness check in protein mode. Further setting applied were: proteins from the closely related species _Galeolaria caespitosa_, the uniprot database, the Spiralia OrthoDB12 database for the BUSCO analyses, and a minimal size of the ORF models of 50 aa.
 
 ### Mitochondrial genomes
 13. Sbatch_mt_ReadMapping_comb_longRead.sh: Bash script to map the HiFi reads to the two mitochondrial consensus sequences with Minimap2 v2.17 and to sort and index the alignments with SAMtools v1.16.1.
